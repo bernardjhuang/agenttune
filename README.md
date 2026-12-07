@@ -2,7 +2,7 @@
 
 **Measure how AI models actually behave—and give any assistant clear, copy-paste communication rules.**
 
-AgentTune studies AI model personalities across `25` model families (`87` primary checkpoints / `93` tested), pairs the findings with `5` free personality tests, `10` browser tools, `54` practical setup guides, and this open repository of `43` editable tuning templates plus local test scoring.
+AgentTune studies AI model personalities across `25` model families (`87` primary checkpoints / `93` tested), pairs the findings with `12` free local tests (`6` open personality surveys + `6` AI-native quizzes), `10` browser tools, `39` setup guides, `25` specialist role templates, and `43` editable personality tunings plus local test scoring.
 
 [Website](https://agent-tune.com/) · [Model Profiles](https://agent-tune.com/models/) · [Personality Atlas](https://agent-tune.com/research/ai-personality-rankings) · [Preference Builder](https://agent-tune.com/tools/custom-instructions-generator) · [Library](https://agent-tune.com/library/) · [Tests](https://agent-tune.com/tests/) · [Guides](https://agent-tune.com/guides/) · [Research](https://agent-tune.com/research) · [Site & Research Repo](https://github.com/bernardjhuang/agenttune-website)
 
@@ -20,7 +20,7 @@ Our latest benchmark tests `93` checkpoints across `25` proprietary and open-wei
 
 Explore the cross-family Atlas by framework: [MBTI](https://agent-tune.com/research/ai-mbti-personalities) · [Enneagram](https://agent-tune.com/research/ai-enneagram-personalities) · [Big Five](https://agent-tune.com/research/ai-big-five-personalities) · [DISC](https://agent-tune.com/research/ai-disc-personalities) · [IPIP-HEXACO](https://agent-tune.com/research/ai-hexaco-personalities) · [Attachment Styles](https://agent-tune.com/research/ai-attachment-styles).
 
-*(Research datasets, runner scripts, CSVs, and the 36 empirical studies live in [bernardjhuang/agenttune-website](https://github.com/bernardjhuang/agenttune-website). This repository holds the canonical tuning library and local scoring engine.)*
+*(Research datasets, runner scripts, CSVs, and the 28 empirical studies live in [bernardjhuang/agenttune-website](https://github.com/bernardjhuang/agenttune-website) and [bernardjhuang/agenttune-benchmarks](https://github.com/bernardjhuang/agenttune-benchmarks). This repository holds the canonical tuning library and local scoring engine.)*
 
 ---
 
@@ -49,7 +49,8 @@ AgentTune exposes machine-readable endpoints and a zero-auth Claude Code plugin 
   /plugin marketplace add bernardjhuang/agenttune
   /plugin install agenttune@agenttune
   ```
-- **Stateless MCP server (`v1.5.0`, 12 read-only tools):** `https://agent-tune.com/mcp` (`claude mcp add --transport http agenttune https://agent-tune.com/mcp`)
+- **Stateless MCP server (`v1.7.0`, 15 read-only tools + prompts & URI resources):** `https://agent-tune.com/mcp` (`claude mcp add --transport http agenttune https://agent-tune.com/mcp`)
+  - Specialist roles & pods: `list_roles`, `get_role`, `get_pod`
   - Templates & questionnaires: `list_tunings`, `get_tuning`, `get_test_spec`, `list_resources`, `get_resource`, `get_free_tools`
   - Instruction tools & model benchmarks: `check_instructions`, `convert_instructions`, `build_preferences`, `get_model_profile`, `compare_models`, `recommend_rules`
 - **LLM discovery indexes:** [llms.txt](https://agent-tune.com/llms.txt) · [llms-full.txt](https://agent-tune.com/llms-full.txt) · [SKILL.md](https://agent-tune.com/SKILL.md)
