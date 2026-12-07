@@ -1,7 +1,7 @@
 {
   "name": "agenttune",
-  "description": "Measure how AI models behave across 25 model families and apply portable, MIT-licensed communication preference rules across Claude Code, Codex, Cursor, ChatGPT, Claude, and Meta Muse via https://agent-tune.com/mcp.",
-  "version": "1.5.0",
+  "description": "Apply 25 MIT specialist role prompts (5 team pods) and 43 MIT personality tunings, consult 28 studies and 25 model-family profiles via https://agent-tune.com/mcp.",
+  "version": "1.7.0",
   "author": {
     "name": "Bernard Huang",
     "url": "https://agent-tune.com/about"
