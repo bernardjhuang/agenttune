@@ -20,7 +20,7 @@ Our latest benchmark tests `93` checkpoints across `25` proprietary and open-wei
 
 Explore the cross-family Atlas by framework: [MBTI](https://agent-tune.com/research/ai-mbti-personalities) · [Enneagram](https://agent-tune.com/research/ai-enneagram-personalities) · [Big Five](https://agent-tune.com/research/ai-big-five-personalities) · [DISC](https://agent-tune.com/research/ai-disc-personalities) · [IPIP-HEXACO](https://agent-tune.com/research/ai-hexaco-personalities) · [Attachment Styles](https://agent-tune.com/research/ai-attachment-styles).
 
-*(Research datasets, runner scripts, CSVs, and the 28 empirical studies live in [bernardjhuang/agenttune-website](https://github.com/bernardjhuang/agenttune-website) and [bernardjhuang/agenttune-benchmarks](https://github.com/bernardjhuang/agenttune-benchmarks). This repository holds the canonical tuning library and local scoring engine.)*
+*(Research datasets, runner scripts, CSVs, and the 33 empirical studies—including Wave 5 AI Trauma, Inherited Scars, Zombie Rules & Detox suites—live in [bernardjhuang/agenttune-website](https://github.com/bernardjhuang/agenttune-website) and [bernardjhuang/agenttune-benchmarks](https://github.com/bernardjhuang/agenttune-benchmarks). This repository holds the canonical tuning library and local scoring engine.)*
 
 ---
 
